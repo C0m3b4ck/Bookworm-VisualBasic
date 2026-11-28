@@ -3,7 +3,7 @@
 <br>![GitHub All Releases](https://img.shields.io/github/downloads/C0m3b4ck/Bookworm-VisualBasic/total)
 # Bookworm Visual Basic 6
 Wersja programu do zarządzania biblioteką, Bookworm, stworzony w języku Visual Basic 6.0. Autor nie aktualizuje już projektu, ale zachęcam do dzielenia się pomysłami na nowe funkcje lub zgłaszania błędów - może je naprawię.
-<br><b>Rewrite w Pascalu: <a href=https://github.com/C0m3b4ck/BookwormPascal> tutaj.</a></b>
+<br><b>Przepisanie w Pascalu: <a href=https://github.com/C0m3b4ck/BookwormPascal> tutaj.</a></b>
 <br>Niewspierana, niedziałająca wersja w Pythonie dostępna jest <a href=https://github.com/C0m3b4ck/Bookworm> tutaj.</a>
 
 # Wspierane systemy operacyjne
