@@ -1,1 +1,7 @@
-*.exe\n*.log\n*.SCC\nusers.csv\n*.iso
+*.exe
+*.log
+*.SCC
+users.csv
+*.iso
+*.csv
+worklogs

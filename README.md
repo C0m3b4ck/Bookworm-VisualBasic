@@ -2,8 +2,8 @@
 <br>![GitHub All Releases](https://img.shields.io/github/downloads/C0m3b4ck/Bookworm-VisualBasic/total)
 <br><b>🇪🇺🇪🇺🇪🇺Made in Europe🇪🇺🇪🇺🇪🇺</b>
 # Bookworm Visual Basic 6
-Version of the library management program Bookworm but in Visual Basic 6.0. 
-<br><b>Currently undergoing rewrite: <a href=https://github.com/C0m3b4ck/BookwormPascal> here.</a></b>
+Version of the library management program Bookworm but in Visual Basic 6.0. No longer updated by author, but feel free to give feature ideas or report bugs - I might fix them. 
+<br><b>Pascal rewrite: <a href=https://github.com/C0m3b4ck/BookwormPascal> here.</a></b>
 <br>For the unsupported, broken Python version, visit <a href=https://github.com/C0m3b4ck/Bookworm> here.</a>
 # Supported OSes
 <div align="center">

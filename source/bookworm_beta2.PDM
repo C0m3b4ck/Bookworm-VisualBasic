@@ -1,0 +1,993 @@
+[Root]
+Most Recent Package=BookwormVB_v156-floppies
+
+
+[Package|Bookworm141|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Beta1\Package
+
+[Package|Bookworm141|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Bookworm141|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Bookworm141|Files Found]
+
+[Package|Bookworm141|Files Released]
+
+[Package|Bookworm141|Missing Dependency Information]
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=
+
+[Package|Bookworm141|Out-of-Date Dependency Information]
+
+[Package|Bookworm141|Files Added]
+
+[Package|Bookworm141|Files Removed]
+
+[Package|Bookworm141|Files In Project]
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v141-2.exe=Yes
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\WINDOWS\system32\oleaut32.dll=Yes
+C:\WINDOWS\system32\olepro32.dll=Yes
+C:\WINDOWS\system32\asycfilt.dll=Yes
+C:\WINDOWS\system32\stdole2.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+
+[Package|Bookworm141|Configure Registry Files]
+Applicable=No
+
+[Package|Bookworm141|Configure Remote Servers]
+Applicable=No
+
+[Package|Bookworm141|Install Locations]
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v141-2.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+
+[Package|Bookworm141|Configure Shared Files]
+Applicable=Yes
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v141-2.exe=No
+
+[Package|Bookworm141|Distribution]
+Type=single
+Size=1.44 MB
+Title=Bookworm 1.4.1
+
+[Package|Bookworm141|IconGroups]
+Group0=Bookworm 1.4.1
+PrivateGroup0=True
+Parent0=$(Programs)
+
+[Package|Bookworm141|Bookworm 1.4.1]
+Icon1=BookwormVB_v141-2.exe
+Title1=Bookworm 1.4.1
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Bookworm141|Package]
+PackageFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Beta1\Package
+ProjectFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Beta1
+ServerSideCab=
+File1=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Beta1\Package\setup.exe
+File2=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Beta1\Package\Setup.Lst
+File3=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Beta1\Package\BookwormVB_v141-2.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|Bookworm141-Floppies|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Beta1\Package
+
+[Package|Bookworm141-Floppies|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Bookworm141-Floppies|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Bookworm141-Floppies|Files Found]
+
+[Package|Bookworm141-Floppies|Files Released]
+
+[Package|Bookworm141-Floppies|Missing Dependency Information]
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=
+
+[Package|Bookworm141-Floppies|Out-of-Date Dependency Information]
+
+[Package|Bookworm141-Floppies|Files Added]
+
+[Package|Bookworm141-Floppies|Files Removed]
+
+[Package|Bookworm141-Floppies|Files In Project]
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v141-2.exe=Yes
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\WINDOWS\system32\oleaut32.dll=Yes
+C:\WINDOWS\system32\olepro32.dll=Yes
+C:\WINDOWS\system32\asycfilt.dll=Yes
+C:\WINDOWS\system32\stdole2.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+
+[Package|Bookworm141-Floppies|Configure Registry Files]
+Applicable=No
+
+[Package|Bookworm141-Floppies|Configure Remote Servers]
+Applicable=No
+
+[Package|Bookworm141-Floppies|Install Locations]
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v141-2.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+
+[Package|Bookworm141-Floppies|Configure Shared Files]
+Applicable=Yes
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v141-2.exe=No
+
+[Package|Bookworm141-Floppies|Distribution]
+Type=multi
+Size=1.44 MB
+Title=Bookworm 1.4.1
+
+[Package|Bookworm141-Floppies|IconGroups]
+Group0=Bookworm 1.4.1
+PrivateGroup0=True
+Parent0=$(Programs)
+
+[Package|Bookworm141-Floppies|Bookworm 1.4.1]
+Icon1=BookwormVB_v141-2.exe
+Title1=Bookworm 1.4.1
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Bookworm141-Floppies|Package]
+PackageFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Beta1\Package
+ProjectFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Beta1
+ServerSideCab=
+File1=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Beta1\Package\setup.exe
+File2=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Beta1\Package\Setup.Lst
+File3=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Beta1\Package\Bookwo1.CAB
+File4=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Beta1\Package\Bookwo2.CAB
+Handler1=PDWizard.FloppyDplySubWiz
+Handler2=PDWizard.FolderDplySubWiz
+Handler3=PDWizard.WebPostDplySubWiz
+
+
+[Package|Bookworm142|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Beta1\Package
+
+[Package|Bookworm142|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Bookworm142|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Bookworm142|Files Found]
+
+[Package|Bookworm142|Files Released]
+
+[Package|Bookworm142|Missing Dependency Information]
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=
+
+[Package|Bookworm142|Out-of-Date Dependency Information]
+
+[Package|Bookworm142|Files Added]
+
+[Package|Bookworm142|Files Removed]
+
+[Package|Bookworm142|Files In Project]
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\WINDOWS\system32\oleaut32.dll=Yes
+C:\WINDOWS\system32\olepro32.dll=Yes
+C:\WINDOWS\system32\asycfilt.dll=Yes
+C:\WINDOWS\system32\stdole2.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v142.exe=Yes
+
+[Package|Bookworm142|Configure Registry Files]
+Applicable=No
+
+[Package|Bookworm142|Configure Remote Servers]
+Applicable=No
+
+[Package|Bookworm142|Install Locations]
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v141-2.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v142.exe=$(AppPath)
+
+[Package|Bookworm142|Configure Shared Files]
+Applicable=Yes
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v141-2.exe=No
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v142.exe=No
+
+[Package|Bookworm142|Distribution]
+Type=single
+Size=1.44 MB
+Title=Bookworm 1.4.2
+
+[Package|Bookworm142|IconGroups]
+Group0=Bookworm 1.4.1
+PrivateGroup0=True
+Parent0=$(Programs)
+
+[Package|Bookworm142|Bookworm 1.4.1]
+Icon1=BookwormVB_v141-2.exe
+Title1=Bookworm 1.4.1
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Bookworm142|Package]
+PackageFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Beta1\Package
+ProjectFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1
+ServerSideCab=
+File1=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Beta1\Package\setup.exe
+File2=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Beta1\Package\Setup.Lst
+File3=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Beta1\Package\BookwormVB_v142.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|Bookworm-142|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package
+
+[Package|Bookworm-142|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Bookworm-142|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Bookworm-142|Files Found]
+
+[Package|Bookworm-142|Files Released]
+
+[Package|Bookworm-142|Missing Dependency Information]
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=
+
+[Package|Bookworm-142|Out-of-Date Dependency Information]
+
+[Package|Bookworm-142|Files Added]
+
+[Package|Bookworm-142|Files Removed]
+
+[Package|Bookworm-142|Files In Project]
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v142.exe=Yes
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\WINDOWS\system32\oleaut32.dll=Yes
+C:\WINDOWS\system32\olepro32.dll=Yes
+C:\WINDOWS\system32\asycfilt.dll=Yes
+C:\WINDOWS\system32\stdole2.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+
+[Package|Bookworm-142|Configure Registry Files]
+Applicable=No
+
+[Package|Bookworm-142|Configure Remote Servers]
+Applicable=No
+
+[Package|Bookworm-142|Install Locations]
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v142.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+
+[Package|Bookworm-142|Configure Shared Files]
+Applicable=Yes
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v142.exe=No
+
+[Package|Bookworm-142|Distribution]
+Type=single
+Size=
+Title=Bookworm 1.4.2
+
+[Package|Bookworm-142|IconGroups]
+Group0=Bookworm 1.4.2
+PrivateGroup0=True
+Parent0=$(Programs)
+
+[Package|Bookworm-142|Bookworm 1.4.2]
+Icon1=BookwormVB_v142.exe
+Title1=Bookworm 1.4.2
+StartIn1=$(AppPath)
+Key1=Icon2
+
+[Package|Bookworm-142|Package]
+PackageFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package
+ProjectFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1
+ServerSideCab=
+File1=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\setup.exe
+File2=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\Setup.Lst
+File3=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\BookwormVB_v142.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|Bookworm-142-floppies|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package
+
+[Package|Bookworm-142-floppies|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Bookworm-142-floppies|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Bookworm-142-floppies|Files Found]
+
+[Package|Bookworm-142-floppies|Files Released]
+
+[Package|Bookworm-142-floppies|Missing Dependency Information]
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=
+
+[Package|Bookworm-142-floppies|Out-of-Date Dependency Information]
+
+[Package|Bookworm-142-floppies|Files Added]
+
+[Package|Bookworm-142-floppies|Files Removed]
+
+[Package|Bookworm-142-floppies|Files In Project]
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v142.exe=Yes
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\WINDOWS\system32\oleaut32.dll=Yes
+C:\WINDOWS\system32\olepro32.dll=Yes
+C:\WINDOWS\system32\asycfilt.dll=Yes
+C:\WINDOWS\system32\stdole2.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+
+[Package|Bookworm-142-floppies|Configure Registry Files]
+Applicable=No
+
+[Package|Bookworm-142-floppies|Configure Remote Servers]
+Applicable=No
+
+[Package|Bookworm-142-floppies|Install Locations]
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v142.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+
+[Package|Bookworm-142-floppies|Configure Shared Files]
+Applicable=Yes
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v142.exe=No
+
+[Package|Bookworm-142-floppies|Distribution]
+Type=multi
+Size=1.44 MB
+Title=Bookworm 1.4.2
+
+[Package|Bookworm-142-floppies|IconGroups]
+Group0=Bookworm 1.4.2
+PrivateGroup0=True
+Parent0=$(Programs)
+
+[Package|Bookworm-142-floppies|Bookworm 1.4.2]
+Icon1=BookwormVB_v142.exe
+Title1=Bookworm 1.4.2
+StartIn1=$(AppPath)
+Key1=Icon2
+
+[Package|Bookworm-142-floppies|Package]
+PackageFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package
+ProjectFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1
+ServerSideCab=
+File1=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\setup.exe
+File2=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\Setup.Lst
+File3=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\Bookwo1.CAB
+File4=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\Bookwo2.CAB
+Handler1=PDWizard.FloppyDplySubWiz
+Handler2=PDWizard.FolderDplySubWiz
+Handler3=PDWizard.WebPostDplySubWiz
+
+
+[Package|Bookworm150_cd|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package
+
+[Package|Bookworm150_cd|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Bookworm150_cd|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Bookworm150_cd|Files Found]
+
+[Package|Bookworm150_cd|Files Released]
+
+[Package|Bookworm150_cd|Missing Dependency Information]
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=
+
+[Package|Bookworm150_cd|Out-of-Date Dependency Information]
+
+[Package|Bookworm150_cd|Files Added]
+
+[Package|Bookworm150_cd|Files Removed]
+
+[Package|Bookworm150_cd|Files In Project]
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v150.exe=Yes
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\WINDOWS\system32\oleaut32.dll=Yes
+C:\WINDOWS\system32\olepro32.dll=Yes
+C:\WINDOWS\system32\asycfilt.dll=Yes
+C:\WINDOWS\system32\stdole2.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+
+[Package|Bookworm150_cd|Configure Registry Files]
+Applicable=No
+
+[Package|Bookworm150_cd|Configure Remote Servers]
+Applicable=No
+
+[Package|Bookworm150_cd|Install Locations]
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v150.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+
+[Package|Bookworm150_cd|Configure Shared Files]
+Applicable=Yes
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v150.exe=No
+
+[Package|Bookworm150_cd|Distribution]
+Type=single
+Size=
+Title=Bookworm 1.5.0
+
+[Package|Bookworm150_cd|IconGroups]
+Group0=Bookworm 1.5.0
+PrivateGroup0=True
+Parent0=$(Programs)
+
+[Package|Bookworm150_cd|Bookworm 1.5.0]
+Icon1=BookwormVB_v150.exe
+Title1=Bookworm 1.5.0
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Bookworm150_cd|Package]
+PackageFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package
+ProjectFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1
+ServerSideCab=
+File1=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\setup.exe
+File2=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\Setup.Lst
+File3=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\BookwormVB_v150.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|Bookworm150_Floppies|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package
+
+[Package|Bookworm150_Floppies|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Bookworm150_Floppies|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Bookworm150_Floppies|Files Found]
+
+[Package|Bookworm150_Floppies|Files Released]
+
+[Package|Bookworm150_Floppies|Missing Dependency Information]
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=
+
+[Package|Bookworm150_Floppies|Out-of-Date Dependency Information]
+
+[Package|Bookworm150_Floppies|Files Added]
+
+[Package|Bookworm150_Floppies|Files Removed]
+
+[Package|Bookworm150_Floppies|Files In Project]
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v150.exe=Yes
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\WINDOWS\system32\oleaut32.dll=Yes
+C:\WINDOWS\system32\olepro32.dll=Yes
+C:\WINDOWS\system32\asycfilt.dll=Yes
+C:\WINDOWS\system32\stdole2.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+
+[Package|Bookworm150_Floppies|Configure Registry Files]
+Applicable=No
+
+[Package|Bookworm150_Floppies|Configure Remote Servers]
+Applicable=No
+
+[Package|Bookworm150_Floppies|Install Locations]
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v150.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+
+[Package|Bookworm150_Floppies|Configure Shared Files]
+Applicable=Yes
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v150.exe=No
+
+[Package|Bookworm150_Floppies|Distribution]
+Type=multi
+Size=1.44 MB
+Title=Bookworm 1.5.0
+
+[Package|Bookworm150_Floppies|IconGroups]
+Group0=Bookworm 1.5.0
+PrivateGroup0=True
+Parent0=$(Programs)
+
+[Package|Bookworm150_Floppies|Bookworm 1.5.0]
+Icon1=BookwormVB_v150.exe
+Title1=Bookworm 1.5.0
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Bookworm150_Floppies|Package]
+PackageFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package
+ProjectFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1
+ServerSideCab=
+File1=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\setup.exe
+File2=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\Setup.Lst
+File3=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\Bookwo1.CAB
+File4=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\Bookwo2.CAB
+Handler1=PDWizard.FloppyDplySubWiz
+Handler2=PDWizard.FolderDplySubWiz
+Handler3=PDWizard.WebPostDplySubWiz
+
+
+[Package|Bookworm151CD|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package
+
+[Package|Bookworm151CD|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Bookworm151CD|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Bookworm151CD|Files Found]
+
+[Package|Bookworm151CD|Files Released]
+
+[Package|Bookworm151CD|Missing Dependency Information]
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=
+
+[Package|Bookworm151CD|Out-of-Date Dependency Information]
+
+[Package|Bookworm151CD|Files Added]
+
+[Package|Bookworm151CD|Files Removed]
+
+[Package|Bookworm151CD|Files In Project]
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v151.exe=Yes
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\WINDOWS\system32\oleaut32.dll=Yes
+C:\WINDOWS\system32\olepro32.dll=Yes
+C:\WINDOWS\system32\asycfilt.dll=Yes
+C:\WINDOWS\system32\stdole2.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+
+[Package|Bookworm151CD|Configure Registry Files]
+Applicable=No
+
+[Package|Bookworm151CD|Configure Remote Servers]
+Applicable=No
+
+[Package|Bookworm151CD|Install Locations]
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v151.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+
+[Package|Bookworm151CD|Configure Shared Files]
+Applicable=Yes
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v151.exe=No
+
+[Package|Bookworm151CD|Distribution]
+Type=single
+Size=
+Title=Bookworm 1.5.1
+
+[Package|Bookworm151CD|IconGroups]
+Group0=Bookworm 1.5.1
+PrivateGroup0=True
+Parent0=$(Programs)
+
+[Package|Bookworm151CD|Bookworm 1.5.1]
+Icon1=BookwormVB_v151.exe
+Title1=Bookworm 1.5.1
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Bookworm151CD|Package]
+PackageFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package
+ProjectFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1
+ServerSideCab=
+File1=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\setup.exe
+File2=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\Setup.Lst
+File3=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\BookwormVB_v151.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|Bookworm151_Floppies|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package
+
+[Package|Bookworm151_Floppies|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Bookworm151_Floppies|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Bookworm151_Floppies|Files Found]
+
+[Package|Bookworm151_Floppies|Files Released]
+
+[Package|Bookworm151_Floppies|Missing Dependency Information]
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=
+
+[Package|Bookworm151_Floppies|Out-of-Date Dependency Information]
+
+[Package|Bookworm151_Floppies|Files Added]
+
+[Package|Bookworm151_Floppies|Files Removed]
+
+[Package|Bookworm151_Floppies|Files In Project]
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v151.exe=Yes
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\WINDOWS\system32\oleaut32.dll=Yes
+C:\WINDOWS\system32\olepro32.dll=Yes
+C:\WINDOWS\system32\asycfilt.dll=Yes
+C:\WINDOWS\system32\stdole2.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+
+[Package|Bookworm151_Floppies|Configure Registry Files]
+Applicable=No
+
+[Package|Bookworm151_Floppies|Configure Remote Servers]
+Applicable=No
+
+[Package|Bookworm151_Floppies|Install Locations]
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v151.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+
+[Package|Bookworm151_Floppies|Configure Shared Files]
+Applicable=Yes
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v151.exe=No
+
+[Package|Bookworm151_Floppies|Distribution]
+Type=multi
+Size=1.44 MB
+Title=Bookworm 1.5.1
+
+[Package|Bookworm151_Floppies|IconGroups]
+Group0=Bookworm 1.5.1
+PrivateGroup0=True
+Parent0=$(Programs)
+
+[Package|Bookworm151_Floppies|Bookworm 1.5.1]
+Icon1=BookwormVB_v151.exe
+Title1=Bookworm 1.5.1
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Bookworm151_Floppies|Package]
+PackageFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package
+ProjectFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1
+ServerSideCab=
+File1=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\setup.exe
+File2=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\Setup.Lst
+File3=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\Bookwo1.CAB
+File4=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\Bookwo2.CAB
+Handler1=PDWizard.FloppyDplySubWiz
+Handler2=PDWizard.FolderDplySubWiz
+Handler3=PDWizard.WebPostDplySubWiz
+
+
+[Package|Bookworm156-2kxp|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package
+
+[Package|Bookworm156-2kxp|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Bookworm156-2kxp|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Bookworm156-2kxp|Files Found]
+
+[Package|Bookworm156-2kxp|Files Released]
+
+[Package|Bookworm156-2kxp|Missing Dependency Information]
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=
+
+[Package|Bookworm156-2kxp|Out-of-Date Dependency Information]
+
+[Package|Bookworm156-2kxp|Files Added]
+
+[Package|Bookworm156-2kxp|Files Removed]
+
+[Package|Bookworm156-2kxp|Files In Project]
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v156.exe=Yes
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\WINDOWS\system32\oleaut32.dll=Yes
+C:\WINDOWS\system32\olepro32.dll=Yes
+C:\WINDOWS\system32\asycfilt.dll=Yes
+C:\WINDOWS\system32\stdole2.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+
+[Package|Bookworm156-2kxp|Configure Registry Files]
+Applicable=No
+
+[Package|Bookworm156-2kxp|Configure Remote Servers]
+Applicable=No
+
+[Package|Bookworm156-2kxp|Install Locations]
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v156.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+
+[Package|Bookworm156-2kxp|Configure Shared Files]
+Applicable=Yes
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v156.exe=No
+
+[Package|Bookworm156-2kxp|Distribution]
+Type=single
+Size=
+Title=Bookworm 1.5.6 for Windows 2000/XP
+
+[Package|Bookworm156-2kxp|IconGroups]
+Group0=Bookworm 1.5.6 Windows 2000/XP
+PrivateGroup0=True
+Parent0=$(Programs)
+
+[Package|Bookworm156-2kxp|Bookworm 1.5.6 Windows 2000/XP]
+Icon1=BookwormVB_v156.exe
+Title1=Bookworm 1.5.6 Windows 2000/XP
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Bookworm156-2kxp|Package]
+PackageFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package
+ProjectFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1
+ServerSideCab=
+File1=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\setup.exe
+File2=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\Setup.Lst
+File3=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\BookwormVB_v156.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|BookwormVB_v156-floppies|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package
+
+[Package|BookwormVB_v156-floppies|Configure DAO ISAMs]
+Applicable=No
+
+[Package|BookwormVB_v156-floppies|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|BookwormVB_v156-floppies|Files Found]
+
+[Package|BookwormVB_v156-floppies|Files Released]
+
+[Package|BookwormVB_v156-floppies|Missing Dependency Information]
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=
+
+[Package|BookwormVB_v156-floppies|Out-of-Date Dependency Information]
+
+[Package|BookwormVB_v156-floppies|Files Added]
+
+[Package|BookwormVB_v156-floppies|Files Removed]
+
+[Package|BookwormVB_v156-floppies|Files In Project]
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v156.exe=Yes
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\WINDOWS\system32\oleaut32.dll=Yes
+C:\WINDOWS\system32\olepro32.dll=Yes
+C:\WINDOWS\system32\asycfilt.dll=Yes
+C:\WINDOWS\system32\stdole2.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+
+[Package|BookwormVB_v156-floppies|Configure Registry Files]
+Applicable=No
+
+[Package|BookwormVB_v156-floppies|Configure Remote Servers]
+Applicable=No
+
+[Package|BookwormVB_v156-floppies|Install Locations]
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v156.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Common Files\System\ado\msado20.tlb=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+
+[Package|BookwormVB_v156-floppies|Configure Shared Files]
+Applicable=Yes
+C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Compiled\BookwormVB_v156.exe=No
+
+[Package|BookwormVB_v156-floppies|Distribution]
+Type=multi
+Size=1.44 MB
+Title=BookwormVB 1.5.6 For Windows 2000/XP
+
+[Package|BookwormVB_v156-floppies|IconGroups]
+Group0=BookwormVB 1.5.6 For Windows 2000/XP
+PrivateGroup0=True
+Parent0=$(Programs)
+
+[Package|BookwormVB_v156-floppies|BookwormVB 1.5.6 For Windows 2000/XP]
+Icon1=BookwormVB_v156.exe
+Title1=BookwormVB 1.5.6 For Windows 2000/XP
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|BookwormVB_v156-floppies|Package]
+PackageFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package
+ProjectFolder=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1
+ServerSideCab=
+File1=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\setup.exe
+File2=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\Setup.Lst
+File3=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\Bookwo1.CAB
+File4=C:\Documents and Settings\Administrator\Desktop\VB6_Code\VB6_Code\Bookworm\Revamp1\Package\Bookwo2.CAB
+Handler1=PDWizard.FloppyDplySubWiz
+Handler2=PDWizard.FolderDplySubWiz
+Handler3=PDWizard.WebPostDplySubWiz
