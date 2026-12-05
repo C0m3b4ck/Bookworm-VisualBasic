@@ -234,7 +234,7 @@ If MsgBox("Restore default settings?", vbYesNo) = vbYes Then
     chkLoans.Value = 1
     
     'save and load settings (reset)
-    Call SaveDefaultSettings(False)
+    Call SaveDefaultSettings
     Call LoadSettings
     
     MsgBox "Default settings restored!", vbInformation
@@ -265,20 +265,7 @@ Me.Show
     
     
     If Not Dir(englishus_languages) <> "" Then
-        MsgBox "English-US not found! Recreating language file...", vbInformation
-        
-        'creation logic
-        CreateTextFile ("englishus")
-        Call WriteLineToFile("englishus", _
-        "language" & vbNewLine & _
-        "English US" & vbNewLine & _
-        "Western" & vbNewLine & _
-        "testlinehere,10,True" & vbNewLine _
-        )
-        
-        'move to \languages\ folder
-        FileCopy englishus_path, language_path & Dir(englishus_path)
-        Kill englishus_path
+
         
         'after creating, refresh language list to be included
         Call FindTxtFilesWithWord("language", lstDefaultLanguage, language_path)
@@ -319,7 +306,7 @@ If MsgBox("Selected default language: " & defaultLanguage & vbNewLine & _
 "Enabled same IDs: " & enableSameIDs & vbNewLine & _
 "Checking loans: " & checkLoans & vbNewLine & _
 "SAVE SETTINGS??? Y/N: ", vbYesNo) = vbYes Then
-    SaveSettings (True)
+    SaveSettings
 End If
 
 End Sub

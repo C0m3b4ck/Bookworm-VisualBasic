@@ -2,13 +2,13 @@ VERSION 5.00
 Begin VB.Form superadmin_menu 
    BackColor       =   &H8000000D&
    Caption         =   "Superadmin Menu"
-   ClientHeight    =   8040
+   ClientHeight    =   7920
    ClientLeft      =   60
    ClientTop       =   450
-   ClientWidth     =   5640
+   ClientWidth     =   5505
    LinkTopic       =   "Superadmin Menu"
-   ScaleHeight     =   8040
-   ScaleWidth      =   5640
+   ScaleHeight     =   7920
+   ScaleWidth      =   5505
    StartUpPosition =   3  'Windows Default
    Begin VB.CommandButton cmdSettings 
       Caption         =   "Settings"

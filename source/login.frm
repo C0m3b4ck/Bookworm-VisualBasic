@@ -198,7 +198,8 @@ Public Sub Init()
     txtUsername.Text = ""
     
     If Dir(csvFile) = "" Then
-        MsgBox "User database file not found!", vbCritical, "Error"
+        If doDebug = True Then MsgBox "User database file not found!", vbCritical, "Error"
+        MakeLoginCSV
         register.Init
         Me.Hide
         Exit Sub
@@ -218,20 +219,14 @@ Private Sub chkHide_Click()
 End Sub
 
 Private Sub cmdClear_Click()
-txtPassword.Text = ""
-txtUsername.Text = ""
+    txtPassword.Text = ""
+    txtUsername.Text = ""
 End Sub
 
 Private Sub cmdSubmit_Click()
     Dim username As String
     Dim password As String
-    Dim usernameHash As String
-    Dim passwordHash As String
-    Dim fnum As Integer
-    Dim line As String
-    Dim fields() As String
-    Dim found As Boolean
-    Dim userRole As Integer
+    Dim found_login As Boolean
     
     username = Trim$(txtUsername.Text)
     password = Trim$(txtPassword.Text)
@@ -248,48 +243,9 @@ Private Sub cmdSubmit_Click()
         Exit Sub
     End If
     
-    usernameHash = CryptoMd5Text(username)
-    passwordHash = CryptoMd5Text(password)
+    found_login = VerifyLogin(username, password)
     
-    found = False
-    fnum = FreeFile
-    
-    On Error GoTo errHandler
-    
-    Open csvFile For Input As #fnum
-    
-    ' Skip header line if exists
-    If Not EOF(fnum) Then
-        Line Input #fnum, line
-        ' Check if first line is header (contains "username" or similar)
-        If InStr(1, LCase(line), "username", vbTextCompare) > 0 Then
-            ' Header found, continue
-        Else
-            ' No header or not recognized, rewind for data
-            Seek #fnum, 1
-        End If
-    End If
-    
-    Do While Not EOF(fnum)
-        Line Input #fnum, line
-        
-        ' Skip empty lines
-        If Trim$(line) = "" Then GoTo NextLine
-        
-        fields = Split(line, ",")
-        If UBound(fields) >= 2 Then
-            If Trim$(fields(0)) = usernameHash And Trim$(fields(1)) = passwordHash Then
-                found = True
-                userRole = Val(fields(2)) ' Use Val instead of CInt for safety
-                Exit Do
-            End If
-        End If
-NextLine:
-    Loop
-    
-    Close #fnum
-    
-    If found Then
+    If found_login Then
         Select Case userRole
             Case 3
                 currentUsername = txtUsername.Text
@@ -318,15 +274,11 @@ NextLine:
                 txtPassword.SetFocus
         End Select
     Else
-        MsgBox "Invalid username or password.", vbCritical, "Login Failed"
+        MsgBox "User not found. Check username and password.", vbCritical, "Login Failed"
         txtPassword.Text = ""
         txtPassword.SetFocus
     End If
     Exit Sub
-    
-errHandler:
-    MsgBox "Error accessing user data file: " & Err.Description, vbCritical, "Error"
-    If fnum > 0 Then Close #fnum
     'txtPassword.Text = ""
     'txtPassword.SetFocus
 End Sub

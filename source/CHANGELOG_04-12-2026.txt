@@ -1,0 +1,8 @@
+Changes for December 4th, 2026 (v1.5.10):
+* added debug option which suppresses most message boxes (on by default),
+* made changelog messagebox appear after the changelog was saved,
+* changed login fail message,
+Under-the-hood:
+* separated public functions into separate modules instead of one large main.bas
+* started separation from other forms
+* renamed LoadTextData to LoadLanguageData

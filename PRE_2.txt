@@ -1,0 +1,5 @@
+Before release 2.0:
+* separate business logic from GUI (forms should not contain logic for managing db data)
+* (preferably) make the windows scale nicely
+* cut down on messageboxes, especially upon first start
+* split modules (not just one massive main.bas)

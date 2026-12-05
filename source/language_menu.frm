@@ -106,14 +106,14 @@ If lstLanguages.ListIndex >= 0 Then
         If MsgBox("Do you want to set " & selectedLang & " as default language?" & vbNewLine & "You will be able to change it in settings.", vbYesNo) = vbYes Then
             defaultLanuage = selectedLang
             
-            Call SaveSettings(False)
+            Call SaveSettings
         End If
     End If
     
-    MsgBox "Selected language: " & lstLanguages.List(lstLanguages.ListIndex)
+    If doDebug = True Then MsgBox "Selected language: " & lstLanguages.List(lstLanguages.ListIndex)
     
-    Call SaveSettings(True)
-    Call LoadTextData(selectedLang)
+    Call SaveSettings
+    Call LoadLanguageData(selectedLang)
     
     'hide and open mainmenu
     mainmenu.Init
@@ -125,55 +125,28 @@ End Sub
 
 Private Sub Form_Load()
 
-Call WriteChangelog
-
-'load settings if it exists
-Dim settingsPath As String
-settingsPath = App.Path & "\settings.txt"
-If Dir(settingsPath) <> "" Then
-    Call LoadSettings
-End If
+Call BookwormEntry ' changelog creation, settings etc.
 
 'check if defaultLanguage is not empty
 If defaultLanguage <> "" Then
-    MsgBox "Default language selected: " & defaultLanguage, vbInformation
+    If doDebug = True Then MsgBox "Default language selected: " & defaultLanguage, vbInformation
     Me.Hide
     mainmenu.Init
 End If
 
+'find languages
 Dim language_path As String
 language_path = App.Path & "\languages\"
 
-'find languages
-Call FindTxtFilesWithWord("language", lstLanguages, language_path)
-
-'check if English-US exists, if not - recreate
-Dim englishus_path As String
-englishus_path = App.Path & "\" & "englishus.txt"
-englishus_languages = language_path & "\" & "englishus.txt"
-
-'check if language folder exists
-If Dir(language_path, vbDirectory) = "" Then
-    MsgBox "Language folder not found! Creating folder at:" & vbNewLine & language_path, vbInformation
-    MkDir App.Path & "\languages\"
+If Not Dir(language_path) <> "" Then
+    Call RecreateLanguageFolder
 End If
 
+Call FindTxtFilesWithWord("language", lstLanguages, language_path)
 
-If Not Dir(englishus_languages) <> "" Then
-    MsgBox "English-US not found! Recreating language file...", vbInformation
-    
-    'creation logic
-    CreateTextFile ("englishus")
-    Call WriteLineToFile("englishus", _
-    "language" & vbNewLine & _
-    "English US" & vbNewLine & _
-    "Western" & vbNewLine & _
-    "testlinehere,10,True" & vbNewLine _
-    )
-    
-    'move to \languages\ folder
-    FileCopy englishus_path, language_path & Dir(englishus_path)
-    Kill englishus_path
+englishus_path = App.Path & "\" & "englishus.txt"
+If Not Dir(englishus_path) <> "" Then
+    Call RecreateEnglishUS ' recreate English US file
     
     'after creating, refresh language list to be included
     Call FindTxtFilesWithWord("language", lstLanguages, language_path)

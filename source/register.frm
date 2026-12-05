@@ -228,13 +228,7 @@ Attribute VB_Exposed = False
 
 Option Explicit
 
-Private gRunPath As String
-Private csvFile As String
 Private isPasswordHidden As Boolean
-
-Private Function MD5Hash(ByVal S As String) As String
-    MD5Hash = CryptoMd5Text(S)
-End Function
 
 Private Sub cmdBack_Click()
     Load mainmenu
@@ -244,19 +238,7 @@ End Sub
 
 Public Sub Init()
     Me.Show
-    gRunPath = App.Path
-    csvFile = gRunPath & "\users.csv"
-    MsgBox "CSV File path: " & csvFile, vbOKOnly, "CSV DB PATH"
-
-    ' Create CSV file with header if it does not exist (NEW ORDER: username_hash,password_hash,role,user_id)
-    If Dir(csvFile) = "" Then
-        Dim fnum As Integer
-        fnum = FreeFile
-        Open csvFile For Output As #fnum
-        Print #fnum, "username_hash,password_hash,role,user_id"  ' status(role) is now 3rd column
-        Close #fnum
-        MsgBox "CSV 'database' created at: " & csvFile, vbInformation, "CSV Created"
-    End If
+    MakeLoginCSV
     
     ' Clear form
     txtUsername.Text = ""

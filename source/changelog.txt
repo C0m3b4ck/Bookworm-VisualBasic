@@ -1,6 +1,0 @@
-Changelog for BookwormVB 1.5.8, February 19, 2026
-* removed all button underscores
-* made some menus slimmer
-* removed broken keybinds
-* saves current user name to worklog, added it to welcome message
-
